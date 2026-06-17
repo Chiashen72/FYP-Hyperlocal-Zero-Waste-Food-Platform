@@ -1,0 +1,6 @@
+Model,Accuracy (%),Precision (%),Recall (%),Latency (ms),Size (MB)
+mobilenet_v2,94.6,94.74,94.6,12.55,8.73
+resnet50,92.36,92.36,92.36,51.23,90.0
+mobilenet_v3_large,96.28,96.38,96.28,13.98,16.24
+shufflenet_v2_x1_0,96.77,96.77,96.77,13.06,4.96
+squeezenet1_0,51.75,26.78,51.75,16.95,2.83

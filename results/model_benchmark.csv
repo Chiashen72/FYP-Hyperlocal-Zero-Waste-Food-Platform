@@ -1,0 +1,2 @@
+Model,Size (MB),Weights Path
+mobilenet_v2,8.73,results/checkpoints/mobilenet_v2_best.pth

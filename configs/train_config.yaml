@@ -1,0 +1,11 @@
+project: "food_freshness"
+data:
+  train_data_dir: "data/processed/train"
+  val_data_dir: "data/processed/val"
+  batch_size: 16
+model:
+  base_model: "mobilenet_v2"
+training:
+  learning_rate: 0.001
+  epochs: 15
+  device: "cpu"
