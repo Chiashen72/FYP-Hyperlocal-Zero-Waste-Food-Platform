@@ -10,6 +10,21 @@ import time
 from tqdm import tqdm
 from src.models.food_model import FoodFreshnessClassifier
 
+import random
+import numpy as np
+
+# ── Reproducibility Seeds (SEED=42) ──────────────────────────────────────────
+SEED = 42
+random.seed(SEED)
+np.random.seed(SEED)
+torch.manual_seed(SEED)
+torch.cuda.manual_seed_all(SEED)
+torch.backends.cudnn.deterministic = True
+torch.backends.cudnn.benchmark = False
+print(f"[INFO] Random seed set to: {SEED}")
+# ─────────────────────────────────────────────────────────────────────────────
+
+
 def train_epoch(model, loader, criterion, optimizer, device):
     model.train()
     running_loss, correct, total = 0.0, 0, 0
