@@ -339,3 +339,40 @@ https://github.com/Chiashen72/FYP-Hyperlocal-Zero-Waste-Food-Platform
 
 This project is submitted as academic work for Multimedia University FYP2.
 All rights reserved. Contact the author for usage permissions.
+
+---
+
+## Hardware Documentation
+
+### Training Environment
+Trained on: Intel Core i5-1135G7 @ 2.40GHz (11th Gen), 16GB RAM
+
+OS: Linux Mint 22.1 (xia), 64-bit
+
+Python: 3.12.3
+
+Framework: PyTorch 2.x (CPU only, no GPU)
+
+No GPU acceleration used — transfer learning on CPU is sufficient
+
+for this dataset size.
+
+### Edge Inference Environment
+Edge inference on: Raspberry Pi 4 Model B, 4GB RAM
+
+OS: Raspberry Pi OS 64-bit (Debian Bullseye)
+
+Python: 3.13
+
+Runtime: PyTorch TorchScript (ARM Cortex-A72 @ 1.8GHz)
+
+Camera: Sony IMX219 8MP via 15-pin CSI ribbon cable
+
+Gas Sensor: MQ-135 via MCP3008 10-bit SPI ADC @ 1.35MHz
+
+Voltage Divider: 1K ohm + 2K ohm resistors (5V to 3.3V step-down)
+
+Average inference latency: ~620ms (PyTorch ARM, no NEON acceleration)
+
+Note: TFLite conversion expected to reduce latency to <15ms
+
